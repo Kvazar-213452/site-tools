@@ -1,5 +1,7 @@
 # Free Online Tools & Generators
 
+![Free Online Tools home page](docs/screenshot.png)
+
 A collection of free, fast, browser-based tools for developers, designers, students, and content creators. No signup, no ads, no data sent to servers.
 
 ---
